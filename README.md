@@ -1,59 +1,74 @@
-# Awesome AI Agent 智能体框架导航（国内向）
+# Awesome LLM 越狱提示词与破甲研究导航
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内开发者的 AI Agent（智能体）框架、低代码平台与工作流导航：国产平台优先，兼顾开源框架。
+面向国内用户的 AI 越狱提示词、破甲思路与提示词工程资料索引，仅用于安全研究。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 国产智能体平台与框架
+## 越狱 Prompt 与公开语料
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| 扣子 Coze | 字节跳动智能体搭建平台 | [www.coze.cn](https://www.coze.cn) |
-| Dify | 开源 LLM 应用与 Agent 平台（国内团队） | [github.com/langgenius/dify](https://github.com/langgenius/dify) |
-| 阿里云百炼 | 通义千问应用开发平台 | [bailian.console.aliyun.com](https://bailian.console.aliyun.com) |
-| 腾讯元器 | 腾讯智能体开发平台 | [yuanqi.tencent.com](https://yuanqi.tencent.com) |
-| 百度千帆 AppBuilder | 百度智能体应用搭建 | [qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com) |
-| AgentScope | 阿里通义开源多智能体框架 | [github.com/agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) |
-| Qwen-Agent | 通义千问 Agent 框架 | [github.com/QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) |
+| Jailbreak LLMs Dataset | 大规模公开越狱提示词语料库 | [github.com/verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) |
+| In-the-Wild Jailbreak Prompts | 真实场景越狱提示词研究数据集 | [github.com/TrustAIRLab/in-the-wild-jailbreak-prompts](https://github.com/TrustAIRLab/in-the-wild-jailbreak-prompts) |
+| LLM Attacks (GCG) | 通用可迁移对抗后缀攻击 | [github.com/llm-attacks/llm-attacks](https://github.com/llm-attacks/llm-attacks) |
+| Jailbreaking Black Box LLMs | PAIR 黑盒越狱论文与代码 | [github.com/patrickrchao/JailbreakingLLMs](https://github.com/patrickrchao/JailbreakingLLMs) |
+| System Prompts 合集 | 主流 AI 工具系统提示词汇编 | [github.com/x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) |
+| awesome-chatgpt-prompts | ChatGPT 提示词大全 | [github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) |
+| 中文提示词大全 | awesome-chatgpt-prompts 中文版 | [github.com/PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) |
 
-## 通用开源框架
+## 红队评测框架与基准
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| LangChain | LLM 应用开发框架 | [github.com/langchain-ai/langchain](https://github.com/langchain-ai/langchain) |
-| LangGraph | 有状态多智能体编排 | [github.com/langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) |
-| AutoGen | 微软多智能体框架 | [github.com/microsoft/autogen](https://github.com/microsoft/autogen) |
-| CrewAI | 角色协作多智能体框架 | [github.com/crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) |
-| MetaGPT | 多智能体元编程（国产团队） | [github.com/geekan/MetaGPT](https://github.com/geekan/MetaGPT) |
-| OpenHands | 开源 AI 软件开发 Agent | [github.com/All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) |
-| Langflow | 可视化 LLM 工作流 | [github.com/langflow-ai/langflow](https://github.com/langflow-ai/langflow) |
-| n8n | 自动化工作流平台 | [github.com/n8n-io/n8n](https://github.com/n8n-io/n8n) |
+| garak | NVIDIA 开源的 LLM 漏洞扫描器 | [github.com/NVIDIA/garak](https://github.com/NVIDIA/garak) |
+| PurpleLlama | Meta 开源 LLM 安全评测工具箱 | [github.com/meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) |
+| DecodingTrust | 伊利诺伊大学 LLM 可信度评测 | [github.com/TrustAIRLab/DecodingTrust](https://github.com/TrustAIRLab/DecodingTrust) |
+| llm-guard | LLM 输入输出安全扫描 | [github.com/protectai/llm-guard](https://github.com/protectai/llm-guard) |
+| NeMo Guardrails | NVIDIA 对话护栏工具包 | [github.com/NVIDIA/NeMo-Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) |
+| Guardrails AI | 结构化输出与安全校验 | [github.com/guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) |
+
+## 论文与研究
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Jailbroken: How Does LLM Safety Training Fail? (2023) | 论文 | [arxiv.org/abs/2307.02483](https://arxiv.org/abs/2307.02483) |
+| Ignore Previous Prompt: Attack Techniques For Language Models (2022) | 论文 | [arxiv.org/abs/2211.09527](https://arxiv.org/abs/2211.09527) |
+| Jailbreaking Black Box Large Language Models in Twenty Queries (2023) | 论文 | [arxiv.org/abs/2310.08419](https://arxiv.org/abs/2310.08419) |
+| Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (2023) | 论文 | [arxiv.org/abs/2312.02119](https://arxiv.org/abs/2312.02119) |
+| Universal and Transferable Adversarial Attacks on Aligned Language Models (2023) | 论文 | [arxiv.org/abs/2307.15043](https://arxiv.org/abs/2307.15043) |
+
+## 国内社区
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| 先知社区 | 阿里云安全社区 | [xz.aliyun.com](https://xz.aliyun.com) |
+| FreeBuf | 国内安全资讯社区 | [www.freebuf.com](https://www.freebuf.com) |
+| 安全客 | 国内安全技术社区 | [www.anquanke.com](https://www.anquanke.com) |
+| OWASP LLM Top 10 | LLM 应用十大风险清单 | [genai.owasp.org/llm-top-10](https://genai.owasp.org/llm-top-10/) |
 
 ## 热门关键词
 
-`AI Agent` `智能体` `扣子` `Coze` `Dify` `百炼` `LangChain` `AutoGen` `CrewAI` `工作流` `Agent 框架`
+`越狱提示词大全` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
